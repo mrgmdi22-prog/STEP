@@ -182,3 +182,12 @@ header.top a{font-weight:700;font-family:"El Messiri",sans-serif}
 .ctas{display:flex;gap:10px;flex-wrap:wrap}
 .hero2 .ctas .btn.big{padding:13px 24px;font-size:1.05rem}
 @media(max-width:480px){.hero2 .ctas .btn.big{width:100%}}
+
+/* هوية دفتر السراة: ورق دافئ ونافذة مقوّسة */
+body{background:#FBF8F1 radial-gradient(800px 360px at 90% -60px,#E8F0F7,transparent 70%) no-repeat}
+.hero2{background:#FFFEFB;border-color:#E9E2D3;box-shadow:0 1px 2px rgba(42,52,56,.04),0 14px 34px -20px rgba(42,52,56,.28)}
+.hero2 .art{padding:18px 18px 0}
+.hero2 .art svg{background:linear-gradient(180deg,#E8F0F7,#F6F9FC);border-radius:999px 999px 24px 24px;border:2px solid #C9DDEC;outline:8px solid #FFFEFB;padding:70px 24px 6px;max-width:360px;box-sizing:border-box;overflow:visible}
+.card{background:#FFFEFB;border-color:#E9E2D3}
+.how div{background:#FFFEFB;border:1px solid #E9E2D3}
+.how b{background:#E8F0F7}
