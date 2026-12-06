@@ -9,7 +9,7 @@
     clearTimeout(t);
     var n=d&&(d.count!=null?d.count:d.value);if(n==null)return;
     if(!counted){try{localStorage.setItem(F,'1')}catch(e){}}
-    var f=document.querySelector('footer');if(!f)return;
+    var f=document.querySelector('footer.ahf .ahf-in > div')||document.querySelector('footer');if(!f)return;
     var s=document.createElement('div');s.className='visits';
     s.innerHTML='عدد الزوار: <b dir="ltr">'+Number(n).toLocaleString('en-US')+'</b>';
     f.insertBefore(s,f.firstChild);
