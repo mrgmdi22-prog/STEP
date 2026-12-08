@@ -5,7 +5,7 @@
 <style>.opt.right{border-color:var(--ok);background:var(--okl)}.opt.wrong{border-color:var(--bad);background:var(--badl)}.fb{margin-top:12px;padding:10px 14px;border-radius:12px}.fb.ok{background:var(--okl)}.fb.no{background:var(--badl)}</style></head><body>
 <header class="top"><a href="./">منصة ستيب</a><a href="plan.html" style="font-size:.9rem;font-weight:600">خطتي</a></header>
 <main class="wrap" id="app"></main>
-<script src="assets/data.js"></script><script src="assets/practice.js"></script>
+<script src="assets/data.js"></script><script src="assets/practice.js"></script><script src="assets/practice2.js"></script>
 <script>
 (function(){
 var app=document.getElementById('app'),t=new URLSearchParams(location.search).get('t');
@@ -23,7 +23,7 @@ function render(){var it=items[i],done=it.pick!==null;
  var h='<div class="bar"><i style="width:'+(i/items.length*100)+'%"></i></div><div class="card" style="margin-top:14px"><span class="tag">'+TOPICS[t].n+'</span> <bdi dir="ltr" style="color:#5b6b7c;font-size:.85rem">'+(i+1)+' / '+items.length+'</bdi><div class="q en">'+it.q.q+'</div><div class="opts">';
  it.o.forEach(function(o,k){var c='opt';if(done){if(o===it.q.o[0])c+=' right';else if(k===it.pick)c+=' wrong'}h+='<button class="'+c+'" data-k="'+k+'"'+(done?' disabled':'')+'>'+o+'</button>'});
  h+='</div>';
- if(done){var ok=it.o[it.pick]===it.q.o[0];h+='<div class="fb '+(ok?'ok':'no')+'"><b>'+(ok?'إجابة صحيحة ✓':'الإجابة الصحيحة: ')+'</b>'+(ok?'':'<bdi dir="ltr">'+it.q.o[0]+'</bdi>')+'<div>'+L(it.q.e)+'</div></div>'+
+ if(done){var ok=it.o[it.pick]===it.q.o[0];h+='<div class="fb '+(ok?'ok':'no')+'"><b>'+(ok?'إجابة صحيحة ✓':'الإجابة الصحيحة: ')+'</b>'+(ok?'':'<bdi dir="ltr">'+it.q.o[0]+'</bdi>')+(ok?'':(it.q.w&&it.q.w[it.o[it.pick]]?'<div style="margin-top:6px"><b>لماذا خيارك خطأ؟</b> '+L(it.q.w[it.o[it.pick]])+'</div>':''))+'<div style="margin-top:6px">'+(ok?'':'<b>لماذا هذه صحيحة؟</b> ')+L(it.q.e)+'</div></div>'+
   '<div class="nav"><span></span><button class="btn" id="nx">'+(i===items.length-1?'النتيجة ✓':'التالي →')+'</button></div>'}
  app.innerHTML=h+'</div>';
  app.querySelectorAll('.opt').forEach(function(b){b.onclick=function(){it.pick=+b.dataset.k;if(it.o[it.pick]===it.q.o[0])right++;render()}});
