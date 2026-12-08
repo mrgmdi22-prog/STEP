@@ -15,7 +15,7 @@ var res=null;try{res=JSON.parse(localStorage.getItem('stp.result')||'null')}catc
 if(!t||!PRAC[t]){
  var h='<h2 style="margin:6px 0 12px">اختر موضوعاً للتدريب</h2><div class="grid two">';
  var best={};try{best=JSON.parse(localStorage.getItem('stp.prac')||'{}')}catch(e){}
- Object.keys(PRAC).forEach(function(k){var w=res&&res.topics[k]&&res.topics[k][0]<res.topics[k][1];
+ Object.keys(PRAC).forEach(function(k){var w=res&&res.topics[k]&&res.topics[k][0]/res.topics[k][1]<0.6;
   h+='<a class="card" style="text-decoration:none;color:inherit" href="?t='+k+'"><h3>'+TOPICS[k].n+'</h3><span class="tag'+(w?' soon':'')+'">'+(w?'يحتاج مراجعة':'تدريب')+'</span>'+(best[k]!=null?' <span class="tag">أفضل نتيجة '+best[k]+'/'+PRAC[k].length+'</span>':'')+'</a>'});
  app.innerHTML=h+'</div>';return}
 var items=shuf(PRAC[t]).map(function(q){return{q:q,o:shuf(q.o),pick:null}}),i=0,right=0;

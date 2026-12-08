@@ -22,7 +22,7 @@ var order=Object.keys(res.skills).sort(function(a,b){return pct(res.skills[a])-p
 order.forEach(function(k){var p=pct(res.skills[k]);var c=p<50?'low':p<75?'mid':'high';
  h+='<div class="skill"><div class="row"><span>'+SK[k]+'</span><span>'+res.skills[k][0]+' / '+res.skills[k][1]+' ('+p+'%)</span></div><div class="bar"><i class="'+c+'" style="width:'+p+'%"></i></div></div>'});
 h+='</div>';
-var weak=Object.keys(res.topics).filter(function(t){return res.topics[t][0]<res.topics[t][1]&&TOPICS[t]});
+var weak=Object.keys(res.topics).filter(function(t){return res.topics[t][0]/res.topics[t][1]<0.6&&TOPICS[t]});
 h+='<div class="card" style="margin-top:12px"><h2>مواضع تحتاج مراجعة</h2>';
 if(!weak.length)h+='<p>لم تُسجَّل أخطاء في أي موضوع. يمكنك الانتقال إلى التدريب المتقدم.</p>';
 weak.forEach(function(t){var x=TOPICS[t];h+='<div class="rule"><b>'+x.n+'</b><div>'+L(x.r)+'</div>'+(x.e?'<div class="en" style="color:#5b6b7c;margin-top:4px">'+x.e+'</div>':'')+(PRAC[t]?'<div style="margin-top:6px"><a class="btn sec" style="padding:6px 16px;font-size:.9rem" href="practice.html?t='+t+'">تدرّب على هذا الموضوع</a></div>':'')+'</div>'});

@@ -12,7 +12,18 @@ window.DIAG = {
   {t:'compare', q:'This exam was ____ than the last one.', o:['more difficult','most difficult','difficulter','the more difficult']},
   {t:'wordform', q:'Her ____ to the team was very valuable.', o:['contribution','contribute','contributing','contributive']},
   {t:'reported', q:'She asked me where ____.', o:['I lived','did I live','do I live','I do live']},
-  {t:'agree', q:'The number of students in the class ____ increased.', o:['has','have','are','were']}
+  {t:'agree', q:'The number of students in the class ____ increased.', o:['has','have','are','were']},
+  {t:'tense', q:'While I ____ dinner, the lights went out.', o:['was cooking','cooked','have cooked','cook']},
+  {t:'cond', q:'If she ____ harder, she would have passed the exam.', o:['had studied','studied','studies','would study']},
+  {t:'passive', q:'English ____ in many countries around the world.', o:['is spoken','speaks','is speaking','spoke']},
+  {t:'modal', q:'You ____ have told me earlier; now it is too late.', o:['should','must','can','will']},
+  {t:'relative', q:'This is the house ____ roof was damaged in the storm.', o:['whose','which','who','that']},
+  {t:'prep', q:'She is interested ____ learning Chinese.', o:['in','on','at','about']},
+  {t:'article', q:'He plays ____ guitar very well.', o:['the','a','an','(no article)']},
+  {t:'compare', q:'Of all the students, Salem is ____.', o:['the tallest','taller','tallest','more tall']},
+  {t:'wordform', q:'He answered all the questions ____.', o:['correctly','correct','correction','correctness']},
+  {t:'reported', q:'She told me that she ____ the book the day before.', o:['had finished','finishes','has finished','finish']},
+  {t:'agree', q:'Neither the teacher nor the students ____ ready for the test.', o:['are','is','was','has']}
  ],
  vocab: [
   {t:'vocab', q:'The company decided to <b>postpone</b> the meeting.', o:['delay','cancel','start','record']},
@@ -20,7 +31,13 @@ window.DIAG = {
   {t:'vocab', q:'He is a <b>reliable</b> friend.', o:['someone you can trust','very rich','always late','very funny']},
   {t:'vocab', q:'The results were <b>significant</b>.', o:['important','unclear','false','old']},
   {t:'vocab', q:'The government tried to <b>mitigate</b> the effects of the flood.', o:['make them less serious','make them worse','predict them','ignore them']},
-  {t:'vocab', q:'He was <b>reluctant</b> to answer.', o:['unwilling','eager','able','afraid']}
+  {t:'vocab', q:'He was <b>reluctant</b> to answer.', o:['unwilling','eager','able','afraid']},
+  {t:'vocab', q:'She gave a <b>concise</b> summary of the story.', o:['short and clear','very long','confusing','funny']},
+  {t:'vocab', q:'The new rule will <b>enhance</b> safety.', o:['improve','reduce','test','explain']},
+  {t:'vocab', q:'His <b>diligent</b> work impressed the manager.', o:['hard-working','careless','slow','expensive']},
+  {t:'vocab', q:'It is <b>essential</b> to arrive on time.', o:['absolutely necessary','possible','boring','unusual']},
+  {t:'vocab', q:'The workers tried to <b>conceal</b> the mistake.', o:['hide','repeat','fix quickly','announce']},
+  {t:'vocab', q:'The audience was <b>astonished</b> by the news.', o:['very surprised','bored','angry','relaxed']}
  ],
  reading: [
   {p:'Many students believe that staying up late to study is the best way to prepare for an exam. However, researchers have found that sleep plays a key role in memory. During sleep, the brain organizes what we learned during the day and stores it for later. Students who sleep at least seven hours usually remember more than those who study all night. Therefore, experts advise students to review their notes in the evening and then go to bed early.',
@@ -34,6 +51,12 @@ window.DIAG = {
     {t:'detail', q:'What worries the villagers?', o:['Crowds may harm nature and traditions.','There are too few visitors.','Room prices are too low.','Rooms are not available.']},
     {t:'infer', q:'Why have some villages limited visitors in summer?', o:['To protect nature and local culture','To raise room prices','Because of bad weather','Because families have left']},
     {t:'infer', q:"The writer's attitude to tourism is best described as ____.", o:['balanced','strongly opposed','completely positive','uninterested']}
+   ]},
+  {p:'Reading for pleasure has become less common among teenagers. A recent survey found that only one in five teenagers reads a book for fun every week, compared with almost half twenty years ago. Many say they are too busy with homework and social media. Yet teachers point out that regular reading improves vocabulary, concentration, and writing skills. Some schools have therefore introduced fifteen minutes of silent reading at the start of each day, and early results suggest that students\' test scores are slowly rising.',
+   qs:[
+    {t:'main', q:'What is the passage mainly about?', o:['The decline of reading for pleasure among teenagers and one possible remedy','Why social media is harmful','How to write better essays','The history of school libraries']},
+    {t:'detail', q:'How many teenagers read a book for fun every week today?', o:['About one in five','Almost half','Most of them','Almost none']},
+    {t:'infer', q:'What can be inferred about the schools that introduced silent reading?', o:['They believe daily reading can help students','They banned social media','They reduced homework','They closed their libraries']}
    ]}
  ],
  listening: [
@@ -48,6 +71,12 @@ window.DIAG = {
     {t:'detail', q:'When will the science fair be held now?', o:['On Thursday','On Tuesday','On Wednesday','On Monday']},
     {t:'detail', q:'Why was it moved?', o:['The hall will be used for an exam.','The teachers are away.','It is a holiday.','The projects are not ready.']},
     {t:'detail', q:'What happens to students who are late?', o:['They lose ten marks.','They repeat the project.','They leave the fair.','Nothing happens.']}
+   ]},
+  {k:'conv', L:[['A','Excuse me, does this bus go to the airport?'],['B','No, you need bus forty-two. This one goes to the city center.'],['A','Where can I catch it?'],['B','Across the road, in front of the pharmacy. It comes every twenty minutes.'],['A','Thank you. And how long does the trip take?'],['B','About half an hour, if there is no traffic.']],
+   qs:[
+    {t:'detail', q:'Which bus goes to the airport?', o:['Number forty-two','The bus the man is standing next to','Number twenty','Any bus']},
+    {t:'detail', q:'Where is the bus stop?', o:['Across the road, in front of the pharmacy','Next to the airport','Inside the city center','Behind the station']},
+    {t:'detail', q:'How long is the trip when there is no traffic?', o:['About thirty minutes','Twenty minutes','Forty-two minutes','One hour']}
    ]}
  ]
 };
