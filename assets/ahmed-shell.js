@@ -1,4 +1,4 @@
-/* شريط اختيارات أحمد الموحّد وتذييله: نسخة واحدة تُنسخ كما هي في step و rihla */
+/* شريط اختيارات أحمد الموحّد وتذييله: خاص بمنصة ستيب (رحلة التعلّم الذاتي موقع مستقل لا يُربط هنا) */
 (function(){
   if(window.__ahs||window.top!==window)return; window.__ahs=1;
   var H=location.hostname;
@@ -6,7 +6,6 @@
     {t:'',items:[{h:'ahmedchoices.com',u:'https://ahmedchoices.com/',n:'الصفحة الرئيسية',d:'الباحة: جولات ونجوم',c:'#1F7A74',w:'#EAF4F2'}]},
     {t:'التعليم',items:[
       {h:'step.ahmedchoices.com',u:'https://step.ahmedchoices.com/',n:'منصة ستيب',d:'اختبار وتدريب',c:'#3A6E96',w:'#E8F0F7'},
-      {h:'rihla.ahmedchoices.com',u:'https://rihla.ahmedchoices.com/',n:'رحلة التعلّم الذاتي',d:'خطتك خطوة بخطوة',c:'#4E7D5B',w:'#EAF2E8'},
       {h:'arabic.ahmedchoices.com',u:'https://arabic.ahmedchoices.com/',n:'مرافئ العربية',d:'العربية لغير الناطقين بها',c:'#A65A3A',w:'#F6EBE2'},
       {h:'#vark',u:'https://ahmedchoices.com/vark.html',n:'اختبار فارك',d:'اكتشف أسلوبك في التعلم',c:'#1F7A74',w:'#EAF4F2'}]},
     {t:'الكتابة',items:[{h:'#agora',u:'https://ahmedchoices.com/agora/',n:'مجلة أغورا',d:'مقالاتي وأقلام القرّاء',c:'#7E8B6A',w:'#F0F2EA'}]}
@@ -71,7 +70,7 @@
       var f=document.createElement('footer');f.className='ahf';
       f.innerHTML='<div class="ahf-in"><div><b class="n">أحمد بن سالم</b><p>معلّم ومرشد سياحي وراصد للأفلاك من الباحة.</p>'+
         '<a class="wa" href="https://wa.me/966504611134" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg>راسلني عبر واتساب</a></div>'+
-        '<nav><h4>مواقعي</h4><a href="https://ahmedchoices.com/">الرئيسية</a><a href="https://step.ahmedchoices.com/">منصة ستيب</a><a href="https://rihla.ahmedchoices.com/">رحلة التعلّم الذاتي</a><a href="https://arabic.ahmedchoices.com/">مرافئ العربية</a></nav>'+
+        '<nav><h4>مواقعي</h4><a href="https://ahmedchoices.com/">الرئيسية</a><a href="https://step.ahmedchoices.com/">منصة ستيب</a><a href="https://arabic.ahmedchoices.com/">مرافئ العربية</a></nav>'+
         '<nav><h4>روابط</h4><a href="https://ahmedchoices.com/vark.html">اختبار فارك</a><a href="https://ahmedchoices.com/agora/">مجلة أغورا</a><a href="https://x.com/gmdi22" target="_blank" rel="noopener">مقالاتي على X</a></nav></div>';
       (document.querySelector('.ahf-slot')||document.body).appendChild(f);
     }
